@@ -76,4 +76,4 @@ SETP 14 response内容替换规则模块
 
 内部防护流程图
 
-![openstar](https://github.com/starjun/openstar/master/doc/Openstar.jpg)
+![openstar](https://github.com/starjun/openstar/blob/master/doc/Openstar.jpg)
