@@ -54,7 +54,7 @@ www.abc.com_10.0.0.2
 ```
    GET/POST querystring:
    action=set&ip=1.1.1.2&value=allow
-   action=set&ip=www.chehejia.com_12.25.14.54&value=log
+   action=set&ip=www.test.com_12.25.14.54&value=log
 ```
 ## 删除操作：
 ### 1：删除单个
