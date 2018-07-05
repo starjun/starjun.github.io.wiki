@@ -17,6 +17,9 @@
 ```
    GET/POST querystring:    
    host=all_host
+   
+   控制msg为列表对象 retype=list
+   host=all_host&cer=true&retype=list
 ```
  
 ## 3：查询指定域名、协议的配置参数
