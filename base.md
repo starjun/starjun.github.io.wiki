@@ -202,8 +202,8 @@
 ### 2：查询指定id (支持子节点查询，eg:redis_Mod@state)
 ```
    GET/POST querystring:
-   action=get&mod=base&redis_Mod
-   action=get&mod=base&redis_Mod@state
+   action=get&mod=base&id=redis_Mod
+   action=get&mod=base&id=redis_Mod@state
 ```
 
 ## 修改操作
