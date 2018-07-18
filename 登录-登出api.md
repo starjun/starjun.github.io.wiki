@@ -13,6 +13,11 @@
 URI: http://%ip:%port/api/v2/admin_Mod/login
 GET/POST querystring:
 username=xxxx&password=xxxx
+
+json形式接口
+URI: http://%ip:%port/api/v2/admin_Mod/login_ext
+GET/POST querystring:
+username=xxxx&password=xxxx
 ```
 
 登出操作：
@@ -20,6 +25,10 @@ username=xxxx&password=xxxx
 ```
 GET
 URI: http://%ip:%port/api/v2/admin_Mod/logout
+
+json形式接口
+GET
+URI: http://%ip:%port/api/v2/admin_Mod/logout_ext
 ```
 
 （建议：调用成功后，使用JS清空当前的cookie）
